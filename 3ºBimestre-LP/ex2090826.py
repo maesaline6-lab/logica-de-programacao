@@ -5,6 +5,6 @@ valor_produto = 1200
 
 for i in range(1, 11):
     valor_parcela = valor_produto / i
-    
-print(f"      {i}x de R$ {valor_parcela}")
+
+print(f"      {i}x de R$ {valor_parcela:.2f}")
 print("==========================================")
