@@ -60,9 +60,9 @@ def main():
 
    # TODO: Exibe uma mensagem final mostrando a quantidade total de registros processados.
    print(f"\nTotal de registros processados: {total_processado}")
-   print("\n===============================================================")
+   print("\n=============================================================== ")
    print("                 PROCESSAMENTO CONCLUÍDO              ")
-   print("===============================================================")
+   print("=============================================================== ")
 
 
 # Execução do programa
